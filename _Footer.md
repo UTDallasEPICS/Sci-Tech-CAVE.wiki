@@ -1,3 +1,1 @@
-
-***
-[Back to Home](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki)
+[Back to Top](#wiki-wrapper) | [Back to Home](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki)
