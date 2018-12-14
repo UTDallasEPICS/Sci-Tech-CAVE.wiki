@@ -9,9 +9,9 @@
 Todo
 
 Unity Scene:
-* Environment Base
-* Scenery
-* Flight Path
+* [Environment Base](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Environment-Base)
+* [Scenery](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Scenery)
+* [Flight Path](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Flight-Path)
 * Player Group
     * Player
         * Rigidbody
@@ -24,7 +24,7 @@ Unity Scene:
         * Bird Skeleton
         * Bird Mesh
 * Display Cameras
-    * CameraControl
+    * CameraControl.cs
 * Tracker
     * [SensorInterface.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/SensorInterface.cs)
     * Nuitrack Scripts
