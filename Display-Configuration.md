@@ -1,4 +1,4 @@
-### General Info
+### General
 Display config files tell the software how to set up the cameras in the game world so that when rendered everything looks correct from the user's perspective. To do this, it reads information describing position, size, and rotation of each display (in the case of a projector this is the projected area) from various files.
 
 ### Loading priority
