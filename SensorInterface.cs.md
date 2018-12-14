@@ -1,10 +1,10 @@
-# Function
+### General
 This class takes the raw skeleton data supplied by the Nuitrack SDK and converts it into arm angles and extensions. In doing so it also performs some filtering and error correction of the data (smoothing out noise, prevent the user's arms from jumping).
 
-# Usage
+### Usage
 If a user is detected, calling ProcessSkeleton with the user skeleton passed will return a UserData object that contians the filtered and converted data for arm angles and extension.
 
-# UserData
+### UserData
 * leftArmAngle and rightArmAngle
   * These values are the angle of the user's arms, with positive values being above the horizontal and negative values being below the horizontal. **Note:** The value is reported in degrees not radians
 * leftArmExtension and rightArmExtension
