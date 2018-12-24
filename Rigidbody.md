@@ -5,8 +5,8 @@ The rigidbody component enables physics on the player object. This includes grav
 The parameters of rigidbody are [provided by Unity](https://docs.unity3d.com/ScriptReference/Rigidbody.html). 
 Good starting values for the parameters are as follows:
 * Mass: 1
-* Drag: 0.5 (Note! Changing the collider or mass will change the effect of this value)
-* Angular Drag: 20 (Note! Changing the collider or mass will change the effect of this value)
+* Drag: 0.5 (_Note!_ Changing the collider or mass will change the effect of this value)
+* Angular Drag: 20 (_Note!_ Changing the collider or mass will change the effect of this value)
 * Use Gravity: false (It is enabled by StateController.cs at liftoff, but the starting value shouldn't matter)
 * Is Kinematic: false (We want the physics engine to apply physics to this object)
 * Interpolate: none (No networking involved)
