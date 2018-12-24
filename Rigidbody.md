@@ -1,7 +1,8 @@
 ### General
 The rigidbody component enables physics on the player object. This includes gravity and collision detection (though the collision mesh must be defined with another component - in this case with the sphere collider).
 
-### Parameters
+### Parameter Values
+The parameters of rigidbody are [provided by Unity](https://docs.unity3d.com/ScriptReference/Rigidbody.html). 
 Good starting values for the parameters are as follows:
 * Mass: 1
 * Drag: 0.5 (Note! Changing the collider or mass will change the effect of this value)
