@@ -1,2 +1,2 @@
 ### General
-The Canvas is a UI container. It contains a simple black screen. This is used by StateController.cs to fade in and out between game states.
+The Canvas is a UI container. It contains a simple black screen. This is used by [StateController.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/StateController.cs) to fade in and out between game states.
