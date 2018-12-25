@@ -1,3 +1,3 @@
-The Display Cameras object will always point toward the [Player Group](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Player-Group), and it also moves along the [Flight Path](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Flight-Path), following close behind the player group as specified by the `camera distance` parameter on the Game State (in StateController.cs) object.
+The Display Cameras object will always point toward the [Player Group](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Player-Group), and it also moves along the [Flight Path](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Flight-Path), following close behind the player group as specified by the `camera distance` parameter on the Game State object (in [StateController.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/StateController.cs)).
 
-It will have all game cameras attached to it thanks to its CameraControl.cs script.
+It will have all game cameras attached to it thanks to its [CameraControl.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/CameraControl.cs) script.
