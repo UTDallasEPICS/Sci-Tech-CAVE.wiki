@@ -7,7 +7,7 @@ The State Controller also fades in and out from black when resetting, using the 
 
 ### Parameters
 * Flight Speed: How fast the [Player Group](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Player-Group) will travel along the [Flight Path](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Flight-Path).
-* Force Start Threshold: Minimum force required to liftoff (also check the minimum number of frames in the code, at the end of the 'wait' state).
+* Force Start Threshold: Minimum force required to liftoff (If necessary, also check the minimum number of frames required to liftoff, in the code at the end of the 'wait' state).
 * Liftoff Rate: Rate at which the bird's speed increases from zero to the flight speed.
 * Reset Wait Time: How long after a crash the game waits before resetting.
 * Error Reset Wait Time: How long after the user is lost the game waits before resetting.
