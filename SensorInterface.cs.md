@@ -1,5 +1,5 @@
 ### General
-This class takes the raw skeleton data supplied by the Nuitrack SDK and converts it into arm angles and extensions. In doing so it also performs some filtering and error correction of the data (smoothing out noise, prevent the user's arms from jumping).
+This class takes the raw skeleton data supplied by the [Nuitrack SDK](https://nuitrack.com/) (imported via the [Nuitrack Scripts](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Nuitrack-Scripts)) and converts it into arm angles and extensions. In doing so it also performs some filtering and error correction of the data (smoothing out noise, prevent the user's arms from jumping).
 
 ### Usage
 If a user is detected, calling ProcessSkeleton with the user skeleton passed will return a UserData object that contians the filtered and converted data for arm angles and extension.
