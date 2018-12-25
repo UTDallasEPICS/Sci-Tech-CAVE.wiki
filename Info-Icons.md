@@ -1,2 +1,2 @@
 ### General
-This object contains sprites that provide information to the user, such as how to begin the game or that the sensor cannot find anyone within range. StateController.cs shows and hides these icons.
+This object contains sprites that provide information to the user, such as how to begin the game or that the sensor cannot find anyone within range. [StateController.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/StateController.cs) shows and hides these icons.
