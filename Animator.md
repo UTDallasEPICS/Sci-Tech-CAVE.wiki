@@ -1,5 +1,5 @@
 ### General
-The animator contains CustomAnimatorController, a custom [Animator Controller](https://docs.unity3d.com/Manual/Animator.html) with states for idling and user control. AnimationController.cs triggers the states and sets their parameters.
+The animator contains CustomAnimatorController, a custom [Animator Controller](https://docs.unity3d.com/Manual/Animator.html) with states for idling and user control. [AnimationController.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/AnimationController.cs) triggers the states and sets their parameters.
 
 Uses the following free asset package from the Unity Asset Store:
 * [Living Birds](https://assetstore.unity.com/packages/3d/characters/animals/living-birds-15649)
