@@ -1,6 +1,6 @@
 ### General
 
-The flight path is a fixed Bezier spline along which the player group will travel (followed by the camera).
+The flight path is a fixed Bezier spline along which the [Player Group](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Player-Group) will travel (followed by the [Display Cameras](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Display-Cameras)).
 
 ### Design
 
@@ -13,3 +13,5 @@ Since the birds move relative to the player group and not world space, it is imp
 The BGCurve component makes it easy to edit the spline with its custom user interface integrated into Unity.
 
 Two Cursors (_BGCcCursor_) are used to move the camera and player group along the spline (_BGCcCursorChangeLinear_). We can also easily perform the associated math, such as computing the spline's total distance, with this component (_BGCcMath_).
+
+[StateController.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/StateController.cs) sets the initial positions of the cursors at startup.
