@@ -1,0 +1,2 @@
+### General
+The Left/Right Wing Force are sub-objects of the [Player](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/Player) that determine where the forces calculated by [PlayerController.cs](https://github.com/utdEPICS/Sci-Tech-CAVE/wiki/PlayerController.cs) are applied. The position of these points should be symmetrical and determined by the bird's collider and wingspan.
